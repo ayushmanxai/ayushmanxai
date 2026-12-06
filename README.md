@@ -2,9 +2,9 @@
 
 # AYUSHMAN
 
-**java · backend · DSA**
+**less to flex, more to learn.**
 <br>
-`code-blooded` `Forever learning ` 
+`code-blooded` `forever learning`
 
 <br>
 
@@ -14,8 +14,9 @@
 
 <br>
 
+```
 
 
 <div align="center">
-<sub>KEEP IT SIMPLE.</sub>
+<sub>keep it simple.</sub>
 </div>
