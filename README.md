@@ -1,10 +1,10 @@
 <div align="center">
 
-# ayushman
+# AYUSHMAN
 
 **java · backend · dsa**
 <br>
-`b.tech it` `learning in public` `3rd sem`
+`code-blooded` `Forever learning ` 
 
 <br>
 
