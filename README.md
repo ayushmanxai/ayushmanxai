@@ -14,9 +14,9 @@
 
 <br>
 
-```
 
 
-<div align ="center">
-<sub> keep it simple. </sub>
+
+<div align="center">
+<sub>keep it simple.</sub>
 </div>
