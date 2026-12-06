@@ -2,7 +2,7 @@
 
 # AYUSHMAN
 
-**java · backend · dsa**
+**java · backend · DSA**
 <br>
 `code-blooded` `Forever learning ` 
 
@@ -21,13 +21,8 @@
 
 <br>
 
-```
-> now      building backend skills, one commit at a time
-> next     payment system. idempotent. no double charges.
-> goal     software / ml engineer
-> status   compiling...
-```
+
 
 <div align="center">
-<sub>less talk. more commits.</sub>
+<sub>KEEP IT SIMPLE.</sub>
 </div>
